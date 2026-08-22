@@ -1,0 +1,21 @@
+# Configuracion del bot de trading
+
+exchange: binance          # cualquier exchange soportado por ccxt (datos publicos)
+symbol: BTC/USDT
+timeframe: 1h              # 1m, 5m, 15m, 1h, 4h, 1d, ...
+
+strategy:
+  name: sma_crossover
+  fast_period: 20
+  slow_period: 50
+
+backtest:
+  since: "2024-01-01T00:00:00Z"
+  limit: 1000               # numero de velas a descargar
+  initial_balance: 10000    # balance inicial simulado (USDT)
+  fee_pct: 0.001             # comision por operacion (0.1%)
+
+paper_trading:
+  poll_seconds: 60           # cada cuanto revisar nuevas velas
+  initial_balance: 10000
+  fee_pct: 0.001
