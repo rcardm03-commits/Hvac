@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "CFE Consumo",
+    "slug": "cfe-consumo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0B3D2E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rcardm03.cfeconsumo"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B3D2E"
+      },
+      "package": "com.rcardm03.cfeconsumo"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

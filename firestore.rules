@@ -1,0 +1,20 @@
+rules_version = '2';
+
+// Modelo de seguridad simplificado para uso personal/familiar sin login:
+// cualquiera que conozca tu "código de hogar" (un identificador largo y
+// aleatorio que tú generas al configurar la app) puede leer/escribir SOLO
+// dentro de households/{esecodigo}/**. No hay forma de listar códigos ni de
+// adivinar el de otra persona si usas un código suficientemente largo
+// (la app te sugiere uno tipo UUID). No metas datos sensibles distintos al
+// consumo eléctrico bajo este modelo.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /households/{householdId} {
+      allow read, write: if householdId.size() >= 12;
+
+      match /{document=**} {
+        allow read, write: if householdId.size() >= 12;
+      }
+    }
+  }
+}

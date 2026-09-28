@@ -1,0 +1,19 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+npm-debug.*
+*.log
+.DS_Store
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+credentials.json
+*.jks
+*.tsbuildinfo
+
+# Firebase secrets - copy firebaseConfig.example.ts to firebaseConfig.ts and never commit the real one
+src/firebaseConfig.ts
